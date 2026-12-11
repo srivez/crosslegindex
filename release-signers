@@ -1,0 +1,15 @@
+# =============================================================================
+#  CrossLegal appliance : signataires de publication, pour la vérification à la première installation (ssh-keygen -Y verify)
+# -----------------------------------------------------------------------------
+#  Fichier      : install/release-signers (livré ; copie dans le dépôt de la seconde source à chaque changement)
+#  Rôle         : 1.6.9 lot SE.3. Fichier des signataires autorisés d'OpenSSH (ssh-keygen -Y verify -f, principal « publication ») :
+#                 une ligne par clé de install/release-keys, dans le même ordre, « publication ssh-ed25519 <base64> <libellé> »,
+#                 six au plus ; date de la liste identique à celle de install/release-keys. La référence reste le papier (fiche
+#                 des signataires, kit du cabinet) : règle de comparaison de docs/installation.md, étape 0.
+# -----------------------------------------------------------------------------
+#  Auteur       : Stéphane RIVEZ
+#  Propriété privée de CROSSCOMM R SARL - LUXEMBOURG. Tous droits réservés.
+#  Reproduction, diffusion ou modification interdites sans autorisation écrite.
+# =============================================================================
+# liste du 2026-12-09
+publication ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID3qISxOfYQssFm2teJfiNJT21zOOS+Ni7JM+WhOq6Po publication-2026-11
